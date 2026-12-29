@@ -64,3 +64,19 @@ Author: poc <poc@example.com>
 Date:   2026-12-29 00:21:04
 
     base
+
+$ atomic blame --short shop.py
+77EHYW3LXZBU (poc              2026-12-29    1) def price(qty, unit):
+FOFX3N3KIIJJ (claude+064e      2026-12-29  465)     total = qty * unit
+FOFX3N3KIIJJ (claude+064e      2026-12-29  466)     if qty >= 10:
+FOFX3N3KIIJJ (claude+064e      2026-12-29  467)         total *= 0.9  # 10個以上なら1割引き
+FOFX3N3KIIJJ (claude+064e      2026-12-29  468)     return total
+
+$ atomic insert view bold-snow-100c --to dev (.claude/settings.json をよけたあと)
+
+✓ Inserted 1 change(s)
+  New state: 2MRG2LQYAWUVRBNJB5TKSZ2BBDI4DB572GGIBSRXG2BXUPUVSURA
+  Skipped:   2 (already inserted)
+✓ 5 files updated, 4 directories
+#2 === FOFX3N3KIIJJ ===
+Author: claude+064e <poc@example.com>

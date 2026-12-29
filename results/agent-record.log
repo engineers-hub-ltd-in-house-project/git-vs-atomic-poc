@@ -1,0 +1,66 @@
+change FOFX3N3KIIJJ
+├── Metadata
+│   ├── Author: claude+064e <poc@example.com>
+│   └── Date: 2026-12-29 00:21:16
+├── Message
+│   └── shop.py の price に、10 個以上なら 1 割引きにする処理を足して。理由は、まとめ買いを増やしたいから。...
+├── Dependencies (1)
+│   └── 77EHYW3LXZBU
+├── Graph: +484 vertices, ~1 edges, 16898 bytes
+├── Files changed: 9
+│   ├── .vault/ [added]
+│   │   ├── memory/ [added]
+│   │   │   └── MEMORY.md [modified]
+│   │   ├── prompts/ [added]
+│   │   │   └── system_prompt.md [modified]
+│   │   └── skills/ [added]
+│   │       ├── atomic-vault.md [modified]
+│   │       └── code-intelligence.md [modified]
+│   └── shop.py [modified]
+└── Attestation
+    ├── Vendor: Anthropic
+    ├── Model: claude-haiku-5-5
+    ├── Tool: Cli("claude-code")
+    ├── Type: Complete
+    ├── Session: 064eabdf-53bc-42f4-b19b-f62bac9cf551
+    └── Metadata
+        ├── turn_number: 0
+        └── agent_name: claude-code
+== TRACE
+✗ atomic:INVALID_ARGUMENT: no provenance graph explains change FOFX3N3KIIJJPIETAXDGXOW62S6ROQTC6KOHXC7K73PCA5JNZQTA
+
+== ATTEST
+List and inspect attestations
+
+usage: atomic agent attest [OPTIONS]
+
+Options:
+      --hash <HASH>            Show details for a specific attestation by hash (or prefix)
+      --no-color               Disable ANSI color in output
+      --view <VIEW>            Filter to attestations covering changes in this view
+  -v, --verbose                Show verbose output with model breakdown and coverage
+  -s, --summary                Show a project-level AI provenance summary instead of the attestation
+                               list
+      --pending <PARENT_VIEW>  Summarize the **pending delta** of `--view` relative to the given
+                               parent view (e.g., `--pending dev`). Only changes that are in
+                               `--view` but not in `<parent>` are classified. Implies `--summary`
+                               and requires `--view` to be set
+  -h, --help                   Print help
+  -V, --version                Print version
+No attestations cover changes in this view.
+✓ Switched to view: dev (1 files updated)
+== INSERT
+  Source view: bold-snow-100c
+  Target view: dev
+
+Changes that would be inserted (1):
+
+  1. FOFX3N3KIIJJ shop.py の price に、10 個以上なら 1 割引きにする処理を足して。理由は、まとめ買
+
+ℹ Run 'atomic insert view bold-snow-100c' to insert these changes.
+✗ atomic:PRECONDITION_FAILED: insert would refresh a working copy with unrecorded changes; record, stash, or move those files aside before inserting
+#1 === 77EHYW3LXZBU ===
+Author: poc <poc@example.com>
+Date:   2026-12-29 00:21:04
+
+    base

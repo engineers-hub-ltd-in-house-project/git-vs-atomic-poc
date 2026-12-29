@@ -1,0 +1,30 @@
+commit: 677、ファイル: 50、.git: 1.1M
+import: exit 0、18 秒
+⚠ Git tag '1.1.x' not imported: Invalid operation: Git tag '1.1.x' peels to commit 5574351e275cbe742a7e0c5a8cb3fec9a3c09d89, which has no verified Git state binding; refusing to import an unbound ta
+⚠ Git tag '2.0.0' not imported: Invalid operation: Git tag '2.0.0' peels to commit d101100c395958d67368b8c37d95a9c404598c2e, which has no verified Git state binding; refusing to import an unbound ta
+⚠ Git tag '2.0.0a1' not imported: Invalid operation: Git tag '2.0.0a1' peels to commit ec0b069b8c704ef3c55efbc47d50330d9e04fbb4, which has no verified Git state binding; refusing to import an unboun
+⚠ Git tag '2.0.0rc1' not imported: Invalid operation: Git tag '2.0.0rc1' peels to commit c23001855d36962ee19e19f9c7286c1b2ec534b8, which has no verified Git state binding; refusing to import an unbo
+⚠ Git tag '2.0.0rc2' not imported: Invalid operation: Git tag '2.0.0rc2' peels to commit 5220a78b4d2ce489ba3d461bc2d98a6c59459093, which has no verified Git state binding; refusing to import an unbo
+⚠ Git tag '2.0.1' not imported: Invalid operation: Git tag '2.0.1' peels to commit 8f39dd317914321fed26437c874637641bd598b6, which has no verified Git state binding; refusing to import an unbound ta
+⚠ Git tag '2.0.x' not imported: Invalid operation: Git tag '2.0.x' peels to commit 7c6d8d229565543bb581b9d40fd8f78cd1446784, which has no verified Git state binding; refusing to import an unbound ta
+⚠ Git tag '2.1.0' not imported: Invalid operation: Git tag '2.1.0' peels to commit bfafa6541acd8c7573661d6b1545ff8e8133a43e, which has no verified Git state binding; refusing to import an unbound ta
+⚠ Git tag '2.1.1' not imported: Invalid operation: Git tag '2.1.1' peels to commit 38e9d8a417ac4e578ec422cb58e84c33b207b740, which has no verified Git state binding; refusing to import an unbound ta
+⚠ Git tag '2.1.2' not imported: Invalid operation: Git tag '2.1.2' peels to commit 49d263f60b6f78df8924be51262eeb5216ab1468, which has no verified Git state binding; refusing to import an unbound ta
+⚠ Git tag '2.1.x' not imported: Invalid operation: Git tag '2.1.x' peels to commit 3ddb1ce418712d02f674a171b3f13ab20f6839a7, which has no verified Git state binding; refusing to import an unbound ta
+⚠ Git tag '2.2.0' not imported: Invalid operation: Git tag '2.2.0' peels to commit 096c8d42545d3b68ea21a4f890fb2b2d8979c0bd, which has no verified Git state binding; refusing to import an unbound ta
+.atomic: 35M
+#370 === BVCM2XAJSASG ===
+Date:   2026-12-29 00:21:47
+
+    Initialize vault
+
+#369 === D7H5L7KZCTJV ===
+Date:   2026-12-29 00:21:44
+
+    Initialize repository
+--- git status
+--- atomic status
+On view main
+State: 54YLFMUYPEFR...
+
+nothing to record, working tree clean

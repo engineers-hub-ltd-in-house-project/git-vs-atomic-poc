@@ -1,0 +1,215 @@
+atomic 0.24.0
+git version 2.43.0
+
+######## far
+a だけ: [動く] price() = 200
+b だけ: [動く] price() = 100
+--- Git: exit 0
+def price(qty=1, unit=100):
+    total = qty * unit * 2
+    return total
+
+def label(name):
+    text = name.strip().lower()
+    return text
+[動く] price() = 200
+--- Atomic insert a: exit 0
+✓ Inserted 1 change(s)
+  New state: 2B5LYU2J4LXENELYC3NJCRS7UH72PUK3HWVJORYIO565ETXWGMQA
+✓ 1 files updated, 0 directories
+--- Atomic insert b: exit 0
+✓ Inserted 1 change(s)
+  New state: DT3HP5ZD6UHSZ7YYKXBAIDTYK7GZHQR5JJEEPHDROORYXUYZGBAA
+✓ 1 files updated, 0 directories
+def price(qty=1, unit=100):
+    total = qty * unit * 2
+    return total
+
+def label(name):
+    text = name.strip().lower()
+    return text
+[動く] price() = 200
+conflicts:
+✓ No conflicts.
+
+######## next-line
+a だけ: [動く] price() = 200
+b だけ: [動く] price() = 100
+--- Git: exit 1
+def price(qty=1, unit=100):
+<<<<<<< HEAD
+    total = qty * unit * 2
+    return total
+=======
+    total = qty * unit
+    return round(total)
+>>>>>>> b
+
+def label(name):
+    text = name.strip()
+    return text
+IndentationError: expected an indented block after function definition on line 1
+--- Atomic insert a: exit 0
+✓ Inserted 1 change(s)
+  New state: JKVVD76X6TTMDNDSV77MGXPYBD7GCE2ZP6VBTZWBN2ZTBYUGMLPA
+✓ 1 files updated, 0 directories
+--- Atomic insert b: exit 0
+✓ Inserted 1 change(s)
+  New state: RN6RAEGME6VFAOSSX44T2S47BQWXUA3IZNSRK5VD3V6J2LFURTGA
+✓ 1 files updated, 0 directories
+def price(qty=1, unit=100):
+    total = qty * unit * 2
+    return round(total)
+
+def label(name):
+    text = name.strip()
+    return text
+[動く] price() = 200
+conflicts:
+✓ No conflicts.
+
+######## same-line
+a だけ: [動く] price() = 200
+b だけ: [動く] price() = 120
+--- Git: exit 1
+<<<<<<< HEAD
+def price(qty=2, unit=100):
+=======
+def price(qty=1, unit=120):
+>>>>>>> b
+    total = qty * unit
+    return total
+
+def label(name):
+    text = name.strip()
+    return text
+SyntaxError: invalid syntax
+--- Atomic insert a: exit 0
+✓ Inserted 1 change(s)
+  New state: HX2V5N5BU3XR2ISGZWJR5EWICLAIJEYMFBKI67YVXY72J3LP42BQ
+✓ 1 files updated, 0 directories
+--- Atomic insert b: exit 0
+✓ Inserted 1 change(s)
+  New state: 2T72ULAXSGIVCFIT6GQDRZEBATPCIWBI65KG5TXIEE6HGFNHDDYQ
+✓ 1 files updated, 0 directories
+def price(qty=2, unit=120):
+    total = qty * unit
+    return total
+
+def label(name):
+    text = name.strip()
+    return text
+[動く] price() = 240
+conflicts:
+✓ No conflicts.
+
+######## two-lines
+a だけ: [動く] price() = 200
+b だけ: [動く] price() = 100
+--- Git: exit 0
+def price(qty=1, unit=100):
+    total = qty * unit * 2
+    return int(total)
+
+def label(name):
+    text = name.lower()
+    return text + "!"
+[動く] price() = 200
+--- Atomic insert a: exit 0
+✓ Inserted 1 change(s)
+  New state: KKFRETVFAJXYOFBDSLXSTUVVH2NURISDI4XJDJEI65DCJT225QIA
+✓ 1 files updated, 0 directories
+--- Atomic insert b: exit 0
+✓ Inserted 1 change(s)
+  New state: V3J3SVQ6I7MW362Z27ZFHGHGWG6FRUZ5C73M4PTMD6BK57PYY6VA
+✓ 1 files updated, 0 directories
+    total = qty * unit
+    return total
+
+def label(name):
+    text = name.lower()
+    return text + "!"
+def price(qty=1, unit=100):
+    total = qty * unit * 2
+    return int(total)
+
+def label(name):
+    text = name.strip()
+    return text
+IndentationError: unexpected indent
+conflicts:
+✓ No conflicts.
+
+######## rename
+a だけ: [動く] price() = 100
+b だけ: [動く] price() = 100
+--- Git: exit 0
+def price(qty=1, unit=100):
+    total = qty * unit
+    return label(str(total))
+
+def title(name):
+    text = name.strip()
+    return text
+NameError: name 'label' is not defined
+--- Atomic insert a: exit 0
+✓ Inserted 1 change(s)
+  New state: 564BS35IPHBKNKGELLDC7PPDEFGHJXHQHM6RYWDRD7W5MBF5EWUA
+✓ 1 files updated, 0 directories
+--- Atomic insert b: exit 0
+✓ Inserted 1 change(s)
+  New state: DC6T7IYJ3TG422ATESAZRDADKUTXQD4J33JSQATEPFA544EWBEZQ
+✓ 1 files updated, 0 directories
+def price(qty=1, unit=100):
+    total = qty * unit
+    return label(str(total))
+
+def title(name):
+    text = name.strip()
+    return text
+NameError: name 'label' is not defined
+conflicts:
+✓ No conflicts.
+
+######## same-word
+a だけ: [動く] price() = 100
+b だけ: [動く] price() = 100
+--- Git: exit 1
+def price(qty=1, unit=100):
+    total = qty * unit
+<<<<<<< HEAD
+    return int(total)
+=======
+    return round(total)
+>>>>>>> b
+
+def label(name):
+    text = name.strip()
+    return text
+SyntaxError: invalid syntax
+--- Atomic insert a: exit 0
+✓ Inserted 1 change(s)
+  New state: 6ABTAYH7EKTKDMSVJHBOSMQ3XWS5ZCLUXZXGAQQFLYQLGOG5UPNQ
+✓ 1 files updated, 0 directories
+--- Atomic insert b: exit 0
+⚠ 1 conflicted file — resolve markers, then record:
+    shop.py (line 3)
+See 'atomic conflicts' for details.
+def price(qty=1, unit=100):
+    total = qty * unit
+>>>>>>> 1
+    return int(total)
+======= 1 [3OSGHKES]
+    return round(total)
+<<<<<<< 1
+
+def label(name):
+    text = name.strip()
+    return text
+SyntaxError: invalid decimal literal
+conflicts:
+1 conflicted file:
+
+	shop.py
+	    order conflict at line 3
+
